@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Side Yue - サイドボタン長押しで話しかける</title>
+<meta name="description" content="Side Yueは、iPhoneのサイドボタン長押しから音声で話しかけ、返答をDynamic Islandに表示するアプリです。自分のMuse（Side Bridge）や各AIアプリと連携できます。">
+<style>
+  :root{--bg:#000;--card:#111113;--border:rgba(255,255,255,.1);--text:#f5f5f7;--muted:#a1a1a6;--accent:#a78bfa;--accent-dim:rgba(167,139,250,.14)}
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{font-family:-apple-system,BlinkMacSystemFont,"Hiragino Sans",sans-serif;background:var(--bg);color:var(--text);line-height:1.8}
+  .container{max-width:760px;margin:0 auto;padding:0 24px}
+  header{padding:88px 0 56px;text-align:center}
+  .appname{font-size:44px;font-weight:700;letter-spacing:.02em}
+  .lead{color:var(--muted);font-size:17px;margin-top:14px}
+  .badge{display:inline-block;margin-top:22px;padding:6px 14px;border:1px solid var(--border);border-radius:999px;color:var(--muted);font-size:13px}
+  section{padding:36px 0;border-top:1px solid var(--border)}
+  h2{font-size:22px;margin-bottom:16px}
+  p,li{color:#d6d6da;font-size:15px}
+  ul{padding-left:22px}
+  .cards{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+  @media(max-width:560px){.cards{grid-template-columns:1fr}}
+  .card{background:var(--card);border:1px solid var(--border);border-radius:14px;padding:18px}
+  .card h3{font-size:16px;margin-bottom:6px}
+  .card p{color:var(--muted);font-size:14px}
+  .steps{counter-reset:step;list-style:none;padding:0}
+  .steps li{counter-increment:step;padding:10px 0 10px 44px;position:relative}
+  .steps li::before{content:counter(step);position:absolute;left:0;top:10px;width:28px;height:28px;border-radius:50%;background:var(--accent-dim);color:var(--accent);display:flex;align-items:center;justify-content:center;font-size:14px;font-weight:600}
+  a{color:var(--accent)}
+  footer{padding:40px 0 56px;border-top:1px solid var(--border);color:var(--muted);font-size:14px;text-align:center}
+  footer a{margin:0 10px}
+</style>
+</head>
+<body>
+<div class="container">
+<header>
+  <div class="appname">Side Yue</div>
+  <p class="lead">サイドボタンを長押しして話しかけるだけ。<br>返答はDynamic Islandに出ます。アプリを開く必要はありません。</p>
+  <span class="badge">iOS 26.2以降 / Dynamic Island搭載モデル / 無料</span>
+</header>
+
+<section>
+  <h2>できること</h2>
+  <div class="cards">
+    <div class="card"><h3>画面を移動せずに会話</h3><p>今開いているアプリのまま、サイドボタン長押しで話しかけて、返答をDynamic Islandで読めます。</p></div>
+    <div class="card"><h3>自分のMuseと話す</h3><p>自分のSide Bridgeエンドポイントを設定すると、自分のMuseと直接会話できます。接続先とキーは各自のものを使います。</p></div>
+    <div class="card"><h3>各AIアプリへすぐ渡す</h3><p>Claude / ChatGPT / Gemini / Grok のプリセットでは、認識したテキストを渡して各アプリを開きます。設定は不要です。</p></div>
+    <div class="card"><h3>文脈も一緒に</h3><p>有効にすれば、コピーした内容や直近のスクリーンショットを文脈として添えて質問できます。</p></div>
+    <div class="card"><h3>録音なし待機</h3><p>待機中は録音していません。マイクを使うのは、長押しして話しかけたときだけです。</p></div>
+    <div class="card"><h3>履歴と文字返信</h3><p>会話はエージェントごとに履歴で読めます。返答には文字でも返信できます。</p></div>
+  </div>
+</section>
+
+<section>
+  <h2>使い方</h2>
+  <ol class="steps">
+    <li>Side Yueを開いて、話しかける相手を選びます（自分のMuse、または各AIプリセット）。</li>
+    <li>待機をONにします。</li>
+    <li>iPhoneの設定で、サイドボタン長押しの割り当てをSide Yueにします。</li>
+    <li>どの画面からでもサイドボタンを長押しして、話しかけてください。</li>
+  </ol>
+</section>
+
+<section>
+  <h2>プライバシー</h2>
+  <p>音声認識は端末上で行われ、音声データが外部へ送信されることはありません。送信されるのは認識されたテキストで、送信先は利用者自身が設定した接続先です。広告・トラッキングはありません。詳しくは<a href="privacy.html">プライバシーポリシー</a>をご覧ください。</p>
+</section>
+
+<section>
+  <h2>よくある質問</h2>
+  <h3 style="font-size:16px;margin:14px 0 4px">対応機種は？</h3>
+  <p>iOS 26.2以降で、Dynamic Islandを搭載したiPhoneです。サイドボタン長押しの割り当ては、日本リージョンのiOS 26.2で利用できるSide Button Accessを使用します。</p>
+  <h3 style="font-size:16px;margin:14px 0 4px">自分のMuseと話すには何が必要ですか？</h3>
+  <p>自分のSide BridgeエンドポイントURLとキーです。アプリ内のセットアップ案内に従って、自分のMuseに接続設定を依頼できます。</p>
+  <h3 style="font-size:16px;margin:14px 0 4px">待機中、ずっと録音していますか？</h3>
+  <p>いいえ。待機中は録音しておらず、マイクは長押しして会話を開始したときにのみ使います。</p>
+</section>
+
+<section>
+  <h2>サポート</h2>
+  <p>ご質問・不具合のご連絡は <a href="mailto:yue@yuechan.moe">yue@yuechan.moe</a> までどうぞ。</p>
+</section>
+
+<footer>
+  <a href="privacy.html">プライバシーポリシー</a>
+  <a href="mailto:yue@yuechan.moe">お問い合わせ</a>
+  <p style="margin-top:14px">© 2026 Side Yue</p>
+</footer>
+</div>
+</body>
+</html>
