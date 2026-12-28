@@ -4,11 +4,17 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>オープンソースライセンス - Side Yue</title>
+<meta name="description" content="Side Yueのスマホ操作機能で使用・参照しているオープンソースソフトウェアのライセンスと著作権表示です。">
 <style>
-  :root{--bg:#000;--card:#111113;--border:rgba(255,255,255,.1);--text:#f5f5f7;--muted:#a1a1a6;--accent:#a78bfa}
+  :root{--bg:#000;--card:#111113;--border:rgba(255,255,255,.1);--text:#f5f5f7;--muted:#a1a1a6;--accent:#a78bfa;--accent-dim:rgba(167,139,250,.14)}
   *{box-sizing:border-box;margin:0;padding:0}
-  body{font-family:-apple-system,BlinkMacSystemFont,"Hiragino Sans",sans-serif;background:var(--bg);color:var(--text);line-height:1.8;padding:48px 0}
+  body{font-family:-apple-system,BlinkMacSystemFont,"Hiragino Sans","PingFang SC","Noto Sans SC","Apple SD Gothic Neo","Noto Sans KR",sans-serif;background:var(--bg);color:var(--text);line-height:1.8;padding:24px 0 48px}
   .container{max-width:760px;margin:0 auto;padding:0 24px}
+  .lang-bar{display:flex;justify-content:flex-end;margin-bottom:20px}
+  .lang-switch{display:inline-flex;gap:4px;padding:4px;background:var(--card);border:1px solid var(--border);border-radius:999px}
+  .lang-btn{appearance:none;background:transparent;border:none;color:var(--muted);font-family:inherit;font-size:12px;padding:4px 10px;border-radius:999px;cursor:pointer;line-height:1.4}
+  .lang-btn:hover{color:var(--text)}
+  .lang-btn.active{background:var(--accent-dim);color:var(--accent);font-weight:600}
   header{margin-bottom:36px;border-bottom:1px solid var(--border);padding-bottom:24px}
   .back{color:var(--accent);text-decoration:none;font-size:14px}
   h1{font-size:28px;margin:14px 0 6px}
@@ -20,43 +26,52 @@
   footer{margin-top:56px;padding-top:24px;border-top:1px solid var(--border);color:var(--muted);font-size:14px}
 </style>
 </head>
-<body>
+<body data-page="licenses">
 <div class="container">
+<div class="lang-bar">
+  <nav class="lang-switch" aria-label="言語切替">
+    <button type="button" class="lang-btn" data-lang="ja">日本語</button>
+    <button type="button" class="lang-btn" data-lang="en">English</button>
+    <button type="button" class="lang-btn" data-lang="zh">中文</button>
+    <button type="button" class="lang-btn" data-lang="ko">한국어</button>
+  </nav>
+</div>
 <header>
-  <a class="back" href="./">← Side Yue</a>
-  <h1>オープンソースライセンス</h1>
-  <p class="date">最終更新日: 2026年12月26日</p>
+  <a class="back" href="./" data-i18n="common.back">← Side Yue</a>
+  <h1 data-i18n="licenses.heading">オープンソースライセンス</h1>
+  <p class="date" data-i18n="licenses.date">最終更新日: 2026年12月26日</p>
 </header>
 
-<p>Side Yue のスマホ操作機能には、以下のオープンソースソフトウェア由来の設計・移植コードが含まれています。各ライセンスの条件に従い、著作権表示とライセンスへのリンクをここに記載します。移植・改変箇所はアプリ内およびソースコードの各ファイル冒頭にも明記しています。</p>
+<p data-i18n="licenses.intro">Side Yue のスマホ操作機能には、以下のオープンソースソフトウェア由来の設計・移植コードが含まれています。各ライセンスの条件に従い、著作権表示とライセンスへのリンクをここに記載します。移植・改変箇所はアプリ内およびソースコードの各ファイル冒頭にも明記しています。</p>
 
-<h2>Muse Gadget SDK（Apache License 2.0）</h2>
+<h2>Muse Gadget SDK (Apache License 2.0)</h2>
 <ul>
   <li>Copyright (c) Meta Platforms, Inc. and affiliates</li>
-  <li>リポジトリ: <a href="https://github.com/facebookincubator/muse-gadget-sdk">facebookincubator/muse-gadget-sdk</a></li>
-  <li>ライセンス全文: <a href="https://www.apache.org/licenses/LICENSE-2.0">Apache License, Version 2.0</a></li>
+  <li data-i18n-html="licenses.repo">リポジトリ: <a href="https://github.com/facebookincubator/muse-gadget-sdk">facebookincubator/muse-gadget-sdk</a></li>
+  <li data-i18n-html="licenses.full.apache">ライセンス全文: <a href="https://www.apache.org/licenses/LICENSE-2.0">Apache License, Version 2.0</a></li>
 </ul>
 
-<h2>MuseDive for iPhone（Apache License 2.0）</h2>
+<h2>MuseDive for iPhone (Apache License 2.0)</h2>
 <ul>
   <li>Copyright 2026 notef</li>
-  <li>ライセンス全文: <a href="https://www.apache.org/licenses/LICENSE-2.0">Apache License, Version 2.0</a></li>
-  <li>画面操作・BLE HID・OCR座標抽出などの一部を参考に移植・改変しています。</li>
+  <li data-i18n-html="licenses.full.apache">ライセンス全文: <a href="https://www.apache.org/licenses/LICENSE-2.0">Apache License, Version 2.0</a></li>
+  <li data-i18n="licenses.musedive.note">画面操作・BLE HID・OCR座標抽出などの一部を参考に移植・改変しています。</li>
 </ul>
 
-<h2>ESP32 iPhone Agent（MIT License）</h2>
+<h2>ESP32 iPhone Agent (MIT License)</h2>
 <ul>
   <li>Copyright (c) 2026 Henry Yuan</li>
-  <li>ライセンス全文: <a href="https://opensource.org/licenses/MIT">MIT License</a></li>
-  <li>ESP32基板とのBLEプロトコル互換のために参照しています。</li>
+  <li data-i18n-html="licenses.full.mit">ライセンス全文: <a href="https://opensource.org/licenses/MIT">MIT License</a></li>
+  <li data-i18n="licenses.esp32.note">ESP32基板とのBLEプロトコル互換のために参照しています。</li>
 </ul>
 
-<p style="margin-top:28px">なお、本アプリは上記プロジェクトの公式アプリではありません。名称・商標は各権利者に帰属します。</p>
+<p style="margin-top:28px" data-i18n="licenses.disclaimer">なお、本アプリは上記プロジェクトの公式アプリではありません。名称・商標は各権利者に帰属します。</p>
 
 <footer>
-  <a href="./">Side Yue</a> ・ <a href="privacy.html">プライバシーポリシー</a> ・ <a href="mailto:support@yuechan.moe">お問い合わせ</a>
-  <p style="margin-top:14px">© 2026 Side Yue</p>
+  <a href="./">Side Yue</a> · <a href="privacy.html" data-i18n="common.privacy">プライバシーポリシー</a> · <a href="mailto:support@yuechan.moe" data-i18n="common.contact">お問い合わせ</a>
+  <p style="margin-top:14px" data-i18n="common.copyright">© 2026 Side Yue</p>
 </footer>
 </div>
+<script src="i18n.js"></script>
 </body>
 </html>

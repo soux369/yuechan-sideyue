@@ -3,12 +3,18 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>プライバシーポリシー / Privacy Policy - Side Yue</title>
+<title>プライバシーポリシー - Side Yue</title>
+<meta name="description" content="Side Yueのプライバシーポリシー。音声認識のオンデバイス処理、接続先への送信情報、権限の利用目的について説明します。">
 <style>
-  :root{--bg:#000;--card:#111113;--border:rgba(255,255,255,.1);--text:#f5f5f7;--muted:#a1a1a6;--accent:#a78bfa}
+  :root{--bg:#000;--card:#111113;--border:rgba(255,255,255,.1);--text:#f5f5f7;--muted:#a1a1a6;--accent:#a78bfa;--accent-dim:rgba(167,139,250,.14)}
   *{box-sizing:border-box;margin:0;padding:0}
-  body{font-family:-apple-system,BlinkMacSystemFont,"Hiragino Sans",sans-serif;background:var(--bg);color:var(--text);line-height:1.8;padding:48px 0}
+  body{font-family:-apple-system,BlinkMacSystemFont,"Hiragino Sans","PingFang SC","Noto Sans SC","Apple SD Gothic Neo","Noto Sans KR",sans-serif;background:var(--bg);color:var(--text);line-height:1.8;padding:24px 0 48px}
   .container{max-width:760px;margin:0 auto;padding:0 24px}
+  .lang-bar{display:flex;justify-content:flex-end;margin-bottom:20px}
+  .lang-switch{display:inline-flex;gap:4px;padding:4px;background:var(--card);border:1px solid var(--border);border-radius:999px}
+  .lang-btn{appearance:none;background:transparent;border:none;color:var(--muted);font-family:inherit;font-size:12px;padding:4px 10px;border-radius:999px;cursor:pointer;line-height:1.4}
+  .lang-btn:hover{color:var(--text)}
+  .lang-btn.active{background:var(--accent-dim);color:var(--accent);font-weight:600}
   header{margin-bottom:36px;border-bottom:1px solid var(--border);padding-bottom:24px}
   .back{color:var(--accent);text-decoration:none;font-size:14px}
   h1{font-size:28px;margin:14px 0 6px}
@@ -21,115 +27,78 @@
   footer{margin-top:56px;padding-top:24px;border-top:1px solid var(--border);color:var(--muted);font-size:14px}
 </style>
 </head>
-<body>
+<body data-page="privacy">
 <div class="container">
+<div class="lang-bar">
+  <nav class="lang-switch" aria-label="言語切替">
+    <button type="button" class="lang-btn" data-lang="ja">日本語</button>
+    <button type="button" class="lang-btn" data-lang="en">English</button>
+    <button type="button" class="lang-btn" data-lang="zh">中文</button>
+    <button type="button" class="lang-btn" data-lang="ko">한국어</button>
+  </nav>
+</div>
 <header>
-  <a class="back" href="./">← Side Yue</a>
-  <h1>プライバシーポリシー</h1>
-  <p class="date">最終更新日: 2026年12月25日</p>
+  <a class="back" href="./" data-i18n="common.back">← Side Yue</a>
+  <h1 data-i18n="privacy.heading">プライバシーポリシー</h1>
+  <p class="date" data-i18n="privacy.date">最終更新日: 2026年12月25日</p>
 </header>
 
-<p>Side Yue（以下「本アプリ」）は、iPhoneのサイドボタン長押しから音声で話しかけ、返答をDynamic Islandに表示するアプリです。本ポリシーは、本アプリが扱う情報とその取り扱いを説明します。</p>
+<p data-i18n="privacy.intro">Side Yue（以下「本アプリ」）は、iPhoneのサイドボタン長押しから音声で話しかけ、返答をDynamic Islandに表示するアプリです。本ポリシーは、本アプリが扱う情報とその取り扱いを説明します。</p>
 
-<h2>1. 基本方針</h2>
+<h2 data-i18n="privacy.s1.title">1. 基本方針</h2>
 <ul>
-  <li>本アプリ自体は、開発者のサーバーへ個人情報を収集・送信しません。アカウント登録もありません。</li>
-  <li>広告・トラッキング・解析SDKは含まれていません。</li>
-  <li>会話の送信先は、利用者自身が設定した接続先（各自のSide Bridgeエンドポイント等）です。送信される情報は、その接続先の運営者のポリシーに従います。</li>
-</ul>
-
-<h2>2. 音声と音声認識</h2>
-<ul>
-  <li>マイクは、利用者がサイドボタン長押し等で会話を開始したときにのみ使用します。待機中は録音していません。</li>
-  <li>音声認識はAppleのSpeechAnalyzer / DictationTranscriberにより端末上で行われ、音声データが本アプリから外部へ送信されることはありません。</li>
-  <li>認識されたテキストは、利用者が設定した接続先へ送信されます。</li>
+  <li data-i18n="privacy.s1.i1">本アプリ自体は、開発者のサーバーへ個人情報を収集・送信しません。アカウント登録もありません。</li>
+  <li data-i18n="privacy.s1.i2">広告・トラッキング・解析SDKは含まれていません。</li>
+  <li data-i18n="privacy.s1.i3">会話の送信先は、利用者自身が設定した接続先（各自のSide Bridgeエンドポイント等）です。送信される情報は、その接続先の運営者のポリシーに従います。</li>
 </ul>
 
-<h2>3. 接続先へ送信される情報</h2>
-<p>利用者が設定した接続先（Side Bridgeエンドポイント）へは、会話のために次の情報が送信されます。</p>
+<h2 data-i18n="privacy.s2.title">2. 音声と音声認識</h2>
 <ul>
-  <li>認識されたテキスト（および文字入力したテキスト）</li>
-  <li>会話を区別するためのランダムなID（端末内で生成）</li>
-  <li>利用者が有効にした場合のみ: クリップボードの内容、直近のスクリーンショット画像（文脈として添付する場合）</li>
-</ul>
-<p>接続用のAPIキーは端末のKeychainに保存され、設定した接続先への認証にのみ使用されます。</p>
-
-<h2>4. 他のAIアプリを開く機能</h2>
-<p>Claude / ChatGPT / Gemini / Grok などのプリセットを選んだ場合、本アプリは認識したテキストを渡して各社のアプリまたはWebサイトを開きます。その後の取り扱いは各社のプライバシーポリシーに従います。</p>
-<p>Claude API / Gemini API / OpenAI API の宛先を選んだ場合、認識したテキスト（および有効化した場合の文脈）は、利用者が入力した各自のAPIキーを使って各社のAPIへ直接送信されます。開発者のサーバーを経由することはありません。その後の取り扱いは各社のプライバシーポリシーに従います。</p>
-
-<h2>5. スマホ操作機能（任意）</h2>
-<ul>
-  <li>対応するBluetooth基板と組み合わせた場合のみ利用できる任意機能です。基板がなくても会話機能はそのまま使えます。</li>
-  <li>利用者が画面共有を開始した場合のみ、共有中の画面が利用者の設定した接続先（自分のMuse等）へ送信されます。開発者のサーバーへ送信されることはありません。</li>
-  <li>画面共有は利用者の操作でいつでも停止でき、操作も「ストップ」やボタンで止められます。送信・支払い・削除などの重要な操作は、実行前に確認が入ります。</li>
+  <li data-i18n="privacy.s2.i1">マイクは、利用者がサイドボタン長押し等で会話を開始したときにのみ使用します。待機中は録音していません。</li>
+  <li data-i18n="privacy.s2.i2">音声認識はAppleのSpeechAnalyzer / DictationTranscriberにより端末上で行われ、音声データが本アプリから外部へ送信されることはありません。</li>
+  <li data-i18n="privacy.s2.i3">認識されたテキストは、利用者が設定した接続先へ送信されます。</li>
 </ul>
 
-<h2>6. 端末内に保存される情報</h2>
+<h2 data-i18n="privacy.s3.title">3. 接続先へ送信される情報</h2>
+<p data-i18n="privacy.s3.lead">利用者が設定した接続先（Side Bridgeエンドポイント）へは、会話のために次の情報が送信されます。</p>
 <ul>
-  <li>会話履歴、設定、接続先URL、ランダムな会話IDは端末内に保存されます。</li>
-  <li>APIキーはKeychainに保存されます。</li>
-  <li>アプリを削除すると、これらの情報も削除されます。</li>
+  <li data-i18n="privacy.s3.i1">認識されたテキスト（および文字入力したテキスト）</li>
+  <li data-i18n="privacy.s3.i2">会話を区別するためのランダムなID（端末内で生成）</li>
+  <li data-i18n="privacy.s3.i3">利用者が有効にした場合のみ: クリップボードの内容、直近のスクリーンショット画像（文脈として添付する場合）</li>
+</ul>
+<p data-i18n="privacy.s3.tail">接続用のAPIキーは端末のKeychainに保存され、設定した接続先への認証にのみ使用されます。</p>
+
+<h2 data-i18n="privacy.s4.title">4. 他のAIアプリを開く機能</h2>
+<p data-i18n="privacy.s4.p1">Claude / ChatGPT / Gemini / Grok などのプリセットを選んだ場合、本アプリは認識したテキストを渡して各社のアプリまたはWebサイトを開きます。その後の取り扱いは各社のプライバシーポリシーに従います。</p>
+<p data-i18n="privacy.s4.p2">Claude API / Gemini API / OpenAI API の宛先を選んだ場合、認識したテキスト（および有効化した場合の文脈）は、利用者が入力した各自のAPIキーを使って各社のAPIへ直接送信されます。開発者のサーバーを経由することはありません。その後の取り扱いは各社のプライバシーポリシーに従います。</p>
+
+<h2 data-i18n="privacy.s5.title">5. スマホ操作機能（任意）</h2>
+<ul>
+  <li data-i18n="privacy.s5.i1">対応するBluetooth基板と組み合わせた場合のみ利用できる任意機能です。基板がなくても会話機能はそのまま使えます。</li>
+  <li data-i18n="privacy.s5.i2">利用者が画面共有を開始した場合のみ、共有中の画面が利用者の設定した接続先（自分のMuse等）へ送信されます。開発者のサーバーへ送信されることはありません。</li>
+  <li data-i18n="privacy.s5.i3">画面共有は利用者の操作でいつでも停止でき、操作も「ストップ」やボタンで止められます。送信・支払い・削除などの重要な操作は、実行前に確認が入ります。</li>
 </ul>
 
-<h2>7. 権限の利用目的</h2>
+<h2 data-i18n="privacy.s6.title">6. 端末内に保存される情報</h2>
 <ul>
-  <li>マイク・音声認識: 音声入力のため</li>
-  <li>写真: 直近のスクリーンショットについて質問する機能のため（有効化した場合のみ）</li>
-  <li>カレンダー・リマインダー: Dynamic Islandから予定・リマインダーを登録するため</li>
-  <li>通知: 返答への文字返信のため</li>
+  <li data-i18n="privacy.s6.i1">会話履歴、設定、接続先URL、ランダムな会話IDは端末内に保存されます。</li>
+  <li data-i18n="privacy.s6.i2">APIキーはKeychainに保存されます。</li>
+  <li data-i18n="privacy.s6.i3">アプリを削除すると、これらの情報も削除されます。</li>
 </ul>
 
-<h2>8. お問い合わせ</h2>
-<p>本ポリシーまたは本アプリに関するご質問は <a href="mailto:support@yuechan.moe">support@yuechan.moe</a> までご連絡ください。</p>
+<h2 data-i18n="privacy.s7.title">7. 権限の利用目的</h2>
+<ul>
+  <li data-i18n="privacy.s7.i1">マイク・音声認識: 音声入力のため</li>
+  <li data-i18n="privacy.s7.i2">写真: 直近のスクリーンショットについて質問する機能のため（有効化した場合のみ）</li>
+  <li data-i18n="privacy.s7.i3">カレンダー・リマインダー: Dynamic Islandから予定・リマインダーを登録するため</li>
+  <li data-i18n="privacy.s7.i4">通知: 返答への文字返信のため</li>
+</ul>
 
-<h2>Privacy Policy (English)</h2>
-<p>Side Yue is an app that lets you speak by long-pressing the iPhone side button and shows the reply in the Dynamic Island. Last updated: December 25, 2026.</p>
-<h3>1. Overview</h3>
-<ul>
-  <li>The app itself does not collect or send personal information to the developer's servers. There is no account registration.</li>
-  <li>The app contains no advertising, tracking, or analytics SDKs.</li>
-  <li>Conversations are sent to an endpoint configured by the user (their own Side Bridge endpoint). Data sent there is governed by that operator's policy.</li>
-</ul>
-<h3>2. Voice and speech recognition</h3>
-<ul>
-  <li>The microphone is used only when the user starts a conversation (e.g., by long-pressing the side button). The app does not record while standing by.</li>
-  <li>Speech recognition runs on device using Apple's SpeechAnalyzer / DictationTranscriber. Audio data is never sent out of the app.</li>
-  <li>The recognized text is sent to the endpoint configured by the user.</li>
-</ul>
-<h3>3. Data sent to the configured endpoint</h3>
-<ul>
-  <li>Recognized or typed text</li>
-  <li>A random conversation ID generated on device</li>
-  <li>Only if the user enables them: clipboard contents and/or the most recent screenshot image, attached as context</li>
-</ul>
-<p>The API key is stored in the device Keychain and used only to authenticate to the configured endpoint.</p>
-<h3>4. Opening other AI apps</h3>
-<p>When a preset such as Claude, ChatGPT, Gemini, or Grok is selected, the app opens that provider's app or website with the recognized text. Further handling follows each provider's privacy policy.</p>
-<p>When a Claude API, Gemini API, or OpenAI API destination is selected, the recognized text (and context, if enabled) is sent directly to that provider's API using the user's own API key. It never passes through the developer's servers. Further handling follows each provider's privacy policy.</p>
-<h3>5. Optional phone operation</h3>
-<ul>
-  <li>An optional feature available only when paired with a compatible Bluetooth board. Without the board, chat features work as before.</li>
-  <li>Only when the user starts screen sharing, the shared screen is sent to the endpoint the user configured (such as their own assistant). It is never sent to the developer's servers.</li>
-  <li>Sharing can be stopped at any time, and operation stops on the user's stop command or button. Important actions such as sending, paying, or deleting ask for confirmation first.</li>
-</ul>
-<h3>6. Data stored on device</h3>
-<ul>
-  <li>Conversation history, settings, endpoint URL, and the random conversation ID are stored on device.</li>
-  <li>The API key is stored in the Keychain.</li>
-  <li>Deleting the app deletes this data.</li>
-</ul>
-<h3>7. Permissions</h3>
-<ul>
-  <li>Microphone / Speech Recognition: voice input</li>
-  <li>Photos: asking about the most recent screenshot (only when enabled)</li>
-  <li>Calendars / Reminders: creating events and reminders from the Dynamic Island</li>
-  <li>Notifications: replying to a response by text</li>
-</ul>
-<h3>8. Contact</h3>
-<p>Questions about this policy or the app: <a href="mailto:support@yuechan.moe">support@yuechan.moe</a></p>
+<h2 data-i18n="privacy.s8.title">8. お問い合わせ</h2>
+<p data-i18n-html="privacy.s8.body">本ポリシーまたは本アプリに関するご質問は <a href="mailto:support@yuechan.moe">support@yuechan.moe</a> までご連絡ください。</p>
 
-<footer>© 2026 Side Yue</footer>
+<footer data-i18n="common.copyright">© 2026 Side Yue</footer>
 </div>
+<script src="i18n.js"></script>
 </body>
 </html>
