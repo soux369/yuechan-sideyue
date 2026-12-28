@@ -51,8 +51,9 @@
   <!-- TODO: 配布先が確定したらこのhrefを実URLに差し替える（差し替え箇所はここ1箇所のみ） -->
   <script type="module" src="https://unpkg.com/esp-web-tools@10/dist/web/install-button.js?module"></script>
 <p><esp-web-install-button manifest="https://raw.githubusercontent.com/soux369/side-yue-firmware/master/manifest.json"><button slot="activate" class="download">ブラウザから書き込む</button></esp-web-install-button></p>
-<p><a class="download" href="https://raw.githubusercontent.com/soux369/side-yue-firmware/master/firmware.bin">ファームウェアをダウンロード</a></p>
-  <p class="note">配布ファイルの準備中です。公開までは下記の手順のみご覧ください。</p>
+<p><a class="download" href="https://raw.githubusercontent.com/soux369/side-yue-firmware/master/firmware.bin">安定版ファームウェアをダウンロード</a></p>
+  <p><a class="download" href="https://github.com/soux369/sideyue-firmware/releases/tag/v0.2.0-beta.1">β版 v0.2.0-beta.1（GitHub Releases）</a></p>
+  <p class="note">β版は開発中の先行版です。自己責任でご利用ください。うまく動かない場合は下記のUSB復旧手順で安定版に戻せます。</p>
   <ol class="steps">
     <li>基板にアンテナを取り付け、USB-CケーブルでPCにつなぎます。</li>
     <li>PCのChromeまたはEdgeで書き込みページを開き、ダウンロードしたファームウェアファイル（<code>.bin</code>）を選択します。</li>
@@ -73,6 +74,16 @@ python -m esptool --chip esp32s3 --port COM3 write-flash 0x0 firmware.bin</pre>
     <li>Side Yueを開き、使い方で「基板あり（ESP32）」を選びます。</li>
     <li>セットアップの案内に従って基板と接続し、自分のMuseとのペアリングを進めます。</li>
     <li>画面共有を開始してテストし、声の指示で操作できることを確認します。</li>
+  </ol>
+</section>
+
+<section>
+  <h2>USB復旧手順</h2>
+  <ol class="steps">
+    <li>基板をUSB-CケーブルでPCにつなぎます。</li>
+    <li>安定版ファームウェア（<code>firmware.bin</code>）をダウンロードします。</li>
+    <li>PCのChromeまたはEdgeでこのページの「ブラウザから書き込む」を押すか、esptoolで <code>write-flash 0x0 firmware.bin</code> を実行します。</li>
+    <li>書き込み完了後、基板を電源につなぎ直し、iPhoneのBluetooth設定で古い基板の登録を削除してから再ペアリングします。</li>
   </ol>
 </section>
 
